@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --bg-color: #F8F9FE;
+  --phone-bg: #FFFFFF;
+  --accent-orange: #FF5C00;
+  --accent-blue: #4D7CFE;
+  --text-main: #1A1A1D;
+  --text-sub: #8E9199;
+  --key-gray: #F2F4F7;
+  --shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+body {
+  @apply bg-[#F8F9FE] text-[#1A1A1D] font-sans overflow-hidden;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hide scrollbars but allow scrolling for history if needed */
+::-webkit-scrollbar {
+  display: none;
+}
